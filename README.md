@@ -6,6 +6,8 @@ ausprobieren können, bevor die Änderung in die nächste Version kommt.
 
 **Neu hier?** → **[Erste Schritte](ERSTE-SCHRITTE.md)** – in einer Viertelstunde startklar.
 
+**Ehepaar, Familie, Lauftreff?** → **[Personen und Gruppen](PERSONEN-UND-GRUPPEN.md)** – ein Gesicht = eine Person, zusammengehörige Personen als Gruppe.
+
 ## Was ist Bilder?
 
 **Bilder** bringt Ordnung in große Fotosammlungen: Die App findet auf Ihren Fotos die

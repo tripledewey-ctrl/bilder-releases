@@ -118,6 +118,11 @@ Unter **Config & Scans → 4 · Einstellungen** die **Schwelle** etwas erhöhen 
 **Personen** → eine davon öffnen → **Umbenennen / zusammenführen** → den anderen Namen
 eintragen. Beide werden zu einer Person.
 
+**Ich habe zwei Personen in einem Eintrag angelegt** (z. B. „Erika und Max“) **oder suche
+„Gruppe anlegen“.**
+Jedes Gesicht braucht eine eigene Person. Wie Sie den Eintrag auftrennen und wie Gruppen
+(Ehepaar, Lauftreff …) funktionieren: [Personen und Gruppen](PERSONEN-UND-GRUPPEN.md).
+
 **Meine Fotos liegen jetzt auf einem anderen Laufwerk.**
 **Config & Scans → Bildordner**: in der Ordnerzeile den Pfad ändern → **Prüfen** →
 **Speichern**. Namen und Gesichter bleiben erhalten, nichts muss neu eingelesen werden.
